@@ -104,7 +104,8 @@ python fulfillment.py run --topic "Python асинхронность" --count 10
 
 ```bash
 python fulfillment.py search --query "Что такое event loop?" --top-k 5
-```n
+```
+
 ### Статистика индекса
 
 ```bash
