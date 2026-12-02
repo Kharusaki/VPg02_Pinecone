@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Project data / dumps / local bases
+data/*.json
+data/*.jsonl
+data/*.csv
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+!data/.gitkeep
+
+# Local files with secrets / reports (do not publish)
+Новый текстовый документ.txt
+*Отчет*.docx
+*отчет*.docx
+*Отчёт*.docx
+*отчёт*.docx
+*report*.docx
+*report*.pdf
+*ДЗ*.docx
+*дз*.docx

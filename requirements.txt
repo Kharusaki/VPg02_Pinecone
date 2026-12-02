@@ -1,0 +1,4 @@
+pinecone>=5.0.0
+aiogram>=3.4.0
+openai>=1.30.0
+python-dotenv>=1.0.1
